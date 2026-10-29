@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Casian_Razvan_ActivitatePOO2026/Casian_Razvan_ActivitatePOO2026.vcxproj" />
+</Solution>
