@@ -147,6 +147,7 @@
     <ClCompile Include="seminar06.cpp" />
     <ClCompile Include="seminar07.cpp" />
     <ClCompile Include="seminar08.cpp" />
+    <ClCompile Include="seminar09.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
